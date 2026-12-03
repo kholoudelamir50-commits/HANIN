@@ -58,6 +58,7 @@ Ehab Ebaid
 
 - Final Film: 
 - Storyboard : [view story board](https://drive.google.com/drive/folders/1qZNs9Lr6tUbOFfDUhxyirb8dlVHoTIBH)
-- and Script: 
-- AI Images and Video Scenes: To be added.
-- Project Assets: To be added.
+-  Script : [view script](https://drive.google.com/drive/folders/14kDjtBT8sKfXn0c16PyUA959r2hhHics)
+- AI Images : [view AI Image](https://drive.google.com/drive/folders/1aXLWm_FE3tvU08mUwZkBj4XORKY-xKWh)
+  - Video Scenes: [view video scene](https://drive.google.com/drive/folders/17wC4i4ZO_TgI9SstaDfAN9-q6r7z7HQX)
+- music & sound effects :- Selected from CapCut library and used in the final film editing.
