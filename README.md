@@ -56,7 +56,8 @@ Ehab Ebaid
 
 8. Project Files
 
-- Final Film: To be added.
-- Storyboard and Script: To be added.
+- Final Film: 
+- Storyboard : [view story board](https://drive.google.com/drive/folders/1qZNs9Lr6tUbOFfDUhxyirb8dlVHoTIBH)
+- and Script: 
 - AI Images and Video Scenes: To be added.
 - Project Assets: To be added.
